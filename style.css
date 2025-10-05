@@ -1,0 +1,32 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    background-color: pink;
+}
+
+.img_1 {}
+
+.img_3 {}
+
+.box {
+    width: 100%;
+    height: 100px;
+    margin: 0;
+    padding: 0;
+    background: url("⠀_ㅅ_⠀.jpeg") center / auto repeat fixed;
+    background-blend-mode: darken;
+}
+
+.opaco {
+    width: 100%;
+    height: 100px;
+    background-color: #000a;
+}
+
+h1 {
+    color: white;
+    background-color: transparent;
+    padding: 20px;
+    text-align: center;
+}
+
